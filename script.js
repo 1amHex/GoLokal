@@ -33,3 +33,7 @@
             submitBtn.disabled = true;  
         }
     }
+
+    function acknowledge(){
+        alert('Registration Complete, Interface Coming soon');
+    }
