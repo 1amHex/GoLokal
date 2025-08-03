@@ -1,0 +1,66 @@
+        body{
+            /* #d3b87c --  #aed3c1
+                color: #1d6133
+            */
+            background: linear-gradient(to right,#abd7be, #d3b87c);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+
+        
+        #body{
+            max-width: 500px;
+            padding: 15px
+        }
+        
+        select, input{
+            background-color: transparent;
+            padding:10px 3px ;
+            border-radius: 1em;
+            margin: 10px 0px;
+            width: 100%;
+            border: solid #1d6133 2px;
+            color: grey;
+        }
+
+        option{
+            color: green;
+        }
+
+        label{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #submitBtn{
+            background-color: #1d6133 ;
+            color: white;
+            padding: 8px 100px;
+            border-radius: 1em;
+            border-color: black;
+        }
+
+        a{
+            color:#1d6133;
+            text-decoration: none;
+        }
+
+        .error{
+              color: red;  
+              font-size: 16px;
+        }
+
+        .success{
+            color:green;
+            font-size: 16px;
+        }
+
+        .btn, .pageElement{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }

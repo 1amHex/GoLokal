@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoLokal</title>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <style>
+        body{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        
+        background: linear-gradient(to bottom,#abd7be, white);
+        height: 100vh;
+        margin: 0;
+        }
+
+        nav{
+            background-color: black;
+        }
+        .rating{
+            width: 60px;
+        }
+        h1 {
+            color: green;
+            font-size: ;
+        }
+        #bus-cat{
+            background-color: green;
+            color:white;
+            border-radius: 0.8em;
+            padding: 0px 10px;
+            font-size: 15px;
+        }
+
+        #bus-cat img{
+            width: 15px;
+            vertical-align: baseline;
+        }
+
+        #content-wrapper{
+            margin: 10px;
+        }
+
+
+        .button{
+
+        }
+
+        #order{
+            background-color: green;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            border-radius: 0.8em;
+        }
+
+        #call{
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            border-radius: 0.8em;
+        }
+
+        #call a{
+            color: green;
+            text-decoration: none;
+        }
+
+        #order a{
+            color: white;
+            text-decoration: none; 
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <img src="/res/GoLokal.png" alt="" width="100px">
+    </nav>
+    <div id="content-wrapper">
+        <h1>Mama Cass Kitchen <span id="bus-cat">Food <img src="/res/verified.png" alt=""></span></h1>
+        <p>Authentic Nigerian cuisine made with passion and local ingredients.</p>
+        <p>Lagos</p>
+
+        <div>
+            <span>Loyalty Rewards</span>
+
+            <span>You've visited 5 times</span>
+        </div>
+
+        <p class="button" id="order"><a href="#">Order Now</a></p>
+        <p class="button" id="call"><a href="#">Call Store</a></p>
+
+        <h4>Reviews and Ratings</h4>
+        <p><img src="/res/rating.png" alt="" class="rating"></p>
+        <textarea name="review" id="review"></textarea>
+
+        <div>
+            <p>
+                <span>Vivian. C <i>May 25</i><br><img src="/res/rating.png" alt="" class="rating"></span>
+                <span>The amala is on point! but the meat was small sha.</span> 
+            </p>
+        </div>
+    </div>
+    <footer>
+        <div id="menus">
+
+        </div>
+    </footer>
+    
+
+</body>
+</html>

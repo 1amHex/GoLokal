@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoLokal</title>
+
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+
+
+<style>
+    body{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0px;
+        background: linear-gradient(to bottom,#abd7be, white);
+        height: 100vh;
+    }
+    nav{
+        background-color: black;
+    }
+
+    #search{
+        padding: 3px;
+        width: 99%;
+        background-color: rgb(196, 195, 195);
+        border-radius: 0.8em;
+        border-color: transparent;
+        font-size: large;
+    }
+
+    .cat{
+        display: flex; 
+        justify-content: center; 
+        align-items: center;
+        padding: 6px 10px;
+        display: inline;
+        border: solid none;
+        background-color:  rgb(196, 195, 195);
+        border-radius: 4px;
+        width: 100px;
+        margin-right: 10px;
+
+    }
+
+    #cat-parent{
+        width: 1000px;
+        
+    }
+
+    #item-parent{
+        display: flex;
+        flex-direction: row-reverse;
+        flex-wrap: nowrap;
+    }
+    .item img{
+        width: 120px;
+        border-radius: 10px;
+    }
+
+    .item{
+        width: 30%;
+        /* margin: 10px; */
+    }
+
+    .description{
+        font-size: small;
+    }
+
+    
+</style>
+
+</head>
+<body>
+    <nav>
+        <img src="/res/GoLokal.png" alt="" width="100px">
+    </nav>
+    <h1>Discover & Support Local Brands near You.</h1>
+    <p style="padding: 0px 10px;"><input type="search" name="search" id="search" placeholder="Search for brands near you"></p>
+
+    <h3>Categories</h3>
+    <p id="cat-parent">
+        <p class="cat"><img src="res/clothe.png" alt="Fashion" style="width:19px; vertical-align: middle;"><span style="vertical-align: middle;">Fashion</span> </p>
+        <p class="cat"><img src="res/clothe.png" alt="Food" style="width:19px; vertical-align: middle;"><span style="vertical-align: middle;">Food</span> </p>
+        <p class="cat"><img src="res/Beauty.png" alt="Beauty" style="width:19px; vertical-align: middle;"><span style="vertical-align: middle;">Beauty</span> </p>
+    </p>
+
+    <h3>Featured Vendors Near You</h3>
+    <div class="item-parent">
+        <div class="item" id="item-1">
+            <img src="res/Clothing.jpg" alt="">
+            <p class="description"><b>Adire Luxe</b><img src="res/verified.png" alt="" style="width:19px; vertical-align: middle;"> <br><i>Lagos</i></p>
+        </div>
+
+        <div class="item" id="item-2">
+            <img src="res/food-eba.jpg" alt="">
+            <p class="description"><b>Mama Cass Kitchen</b><img src="res/verified.png" alt="" style="width:19px; vertical-align: middle;"> <br><i>Lagos</i></p>
+        </div>
+    </div>
+
+    <p><img src="res/heart.png" alt="" style="width:24px; vertical-align: middle;">Earn rewards every time you shop Lokal.</p>
+</body>
+</html>

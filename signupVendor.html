@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoLokal</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+</head>
+<body>
+        <div id="body">
+            <div style="display: flex; justify-content: center; align-items: center;">
+                <img src="res/store2.png" alt="" width="190px">
+            </div>
+            <h1 style="color: #1d6133;" class="pageElement">Join GoLokal</h1>
+            
+            <h3>Showcase your business, reach new customers, and grow your sales with GoLokal</h3>
+
+            <form action="" method="post">
+                <input type="text" name="business_name" id="business_name" placeholder="Business Name" required><br>
+
+                <select name="business_category" id="business_category">
+                    <option value="">--Business Category--</option>
+
+                    <option value="fashion">Fashion & Apparel</option>
+                    <option value="beauty">Beauty & Personal Care</option>
+                    <option value="groceries">Groceries & Food</option>
+                    <option value="books">Books & Stationery</option>
+                    <option value="jewelry">Jewelry & Accessories</option>
+                    <option value="arts_crafts">Arts, Crafts & DIY</option>
+                    <option value="tailoring">Tailoring & Fashion Design</option>
+
+                </select>
+
+                <select name="business_location" id="business_location">
+                    <option value="">--Location--</option>
+                    <option value="abia">Abia</option>
+                    <option value="adamawa">Adamawa</option>
+                    <option value="anambra">Anambra</option>
+                    <option value="akwa_ibom">Akwa Ibom</option>
+                    <option value="bauchi">Bauchi</option>
+                    <option value="bayelsa">Bayelsa</option>
+                    <option value="benue">Benue</option>
+                    <option value="borno">Borno</option>
+                    <option value="cross_river">Cross River</option>
+                    <option value="delta">Delta</option>
+                    <option value="ebonyi">Ebonyi</option>
+                    <option value="edo">Edo</option>
+                    <option value="ekiti">Ekiti</option>
+                    <option value="enugu">Enugu</option>
+                    <option value="gombe">Gombe</option>
+                    <option value="imo">Imo</option>
+                    <option value="jigawa">Jigawa</option>
+                    <option value="kaduna">Kaduna</option>
+                    <option value="kano">Kano</option>
+                    <option value="katsina">Katsina</option>
+                    <option value="kebbi">Kebbi</option>
+                    <option value="kogi">Kogi</option>
+                    <option value="kwara">Kwara</option>
+                    <option value="lagos">Lagos</option>
+                    <option value="nasarawa">Nasarawa</option>
+                    <option value="niger">Niger</option>
+                    <option value="ogun">Ogun</option>
+                    <option value="ondo">Ondo</option>
+                    <option value="osun">Osun</option>
+                    <option value="oyo">Oyo</option>
+                    <option value="plateau">Plateau</option>
+                    <option value="rivers">Rivers</option>
+                    <option value="sokoto">Sokoto</option>
+                    <option value="taraba">Taraba</option>
+                    <option value="yobe">Yobe</option>
+                    <option value="zamfara">Zamfara</option>  
+                </select>
+
+                <input type="email" name="email" id="email" placeholder="E-mail" required><br>
+                <input type="password" name="password" id="password" placeholder="Password" required><br>
+                <input type="password" name="confirmPassword" id="confirmPassword" placeholder="Confirm Password" required>
+                <input type="file" name="govtId" id="govtId" accept="image/*" required>
+
+                <label for="termsCondition">I agree to the Vendors Terms and Conditions.</label>
+                <input type="checkbox" name="termsCondition" id="termsCondition" style="width:fit-content;" required>
+
+
+                    <p id="passwordError" class="error" class="pageElement"></p>
+                    <!-- <p>Remember me</p> -->
+                    <div class="btn">
+                        <button type="submit" class="submit-btn" id="submitBtn">Create My GoLokal Vendor Account</button>
+                    </div>
+                    <p class="pageElement">Already selling on GoLokal?</p>
+                    <p class="pageElement"><a href="#">Log In</a></p>
+
+            </form>
+        </div>
+
+        <script src="script.js"></script>
+</body>
+</html>

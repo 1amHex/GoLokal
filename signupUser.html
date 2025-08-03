@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoLokal</title>
+    <link rel="stylesheet" href="style.css">
+
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+</head>
+<body>
+    
+        <div id="body" style="max-width: 320px;">
+            <div style="display: flex; justify-content: center; align-items: center;">
+                <img src="res/friends.png" alt="" width="200px">
+            </div>
+            
+            <h2 style="color: #1d6133;" class="pageElement">Get Started</h2>
+            <h3>Create an account to enjoy rewards and benefits.</h3>
+
+            <form action="" method="post">
+                <input type="text" name="fname" id="fname" placeholder="Name" required><br>
+                <input type="email" name="email" id="email" placeholder="E-mail" required><br>
+                <input type="password" name="password" id="password" placeholder="Password" required><br>
+                <input type="password" name="confirmPassword" id="confirmPassword" placeholder="Confirm Password" required>
+
+                    <p id="passwordError" class="error" class="pageElement"></p>
+                    <!-- <p>Remember me</p> -->
+                    <div class="btn">
+                        <button type="submit" class="submit-btn" id="submitBtn">Sign Up</button>
+                    </div>
+                    <p class="pageElement">Already have an account?</p>
+                    <p class="pageElement"><a href="#">Log In</a></p>
+
+            </form>
+        </div>
+        <script src="script.js"></script>
+</body>
+</html>
