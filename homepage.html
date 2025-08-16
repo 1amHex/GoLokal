@@ -52,8 +52,9 @@
 
     #item-parent{
         display: flex;
-        flex-direction: row-reverse;
+        flex-direction: row;
         flex-wrap: nowrap;
+        
     }
     .item img{
         width: 120px;
@@ -61,9 +62,21 @@
     }
 
     .item{
-        width: 30%;
-        /* margin: 10px; */
+        width: fit-content;
+        margin: 5px 10px;
     }
+
+/* Css for order buttton */
+/* 
+    #i1{
+        background-color: rgba(0,255,0,5);
+        color: white;
+        text-decoration:none;
+        border-radius: 2em;
+        padding: 0px 10px;
+        border: white solid 2px
+        
+    } */
 
     .description{
         font-size: small;
@@ -88,9 +101,10 @@
     </p>
 
     <h3>Featured Vendors Near You</h3>
-    <div class="item-parent">
+    <div id="item-parent">
         <div class="item" id="item-1">
             <img src="res/Clothing.jpg" alt="">
+             <!-- <a href="#" id="i1">Order Now</a> -->
             <p class="description"><b>Adire Luxe</b><img src="res/verified.png" alt="" style="width:19px; vertical-align: middle;"> <br><i>Lagos</i></p>
         </div>
 

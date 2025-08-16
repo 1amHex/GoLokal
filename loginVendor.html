@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoLokal</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+</head>
+<body>
+        <div id="body">
+            <div style="display: flex; justify-content: center; align-items: center;">
+                <img src="res/store2.png" alt="" width="190px">
+            </div>
+            <h1 style="color: #1d6133;" class="pageElement">Welcome Vendor!</h1>
+            
+            <h3>Showcase your business, reach new customers, and grow your sales with GoLokal</h3>
+
+            <form action="#" method="post" onsubmit="acknowledge()">
+                <input type="email" name="email" id="email" placeholder="E-mail" required><br>
+                <input type="password" name="password" id="password" placeholder="Password" required><br>
+                
+                <p id="passwordError" class="error" class="pageElement"></p>
+                <!-- <p>Remember me</p> -->
+                <div class="btn">
+                    <button type="submit" class="submit-btn" id="submitBtn">Login</button>
+                </div>
+                <p class="pageElement">Aren't selling on GoLokal?</p>
+                <p class="pageElement"><a href="signupVendor.html">Sign Up</a></p>
+            </form>
+        </div>
+
+        <script src="script.js"></script>
+</body>
+</html>
